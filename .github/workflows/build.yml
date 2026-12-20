@@ -64,7 +64,8 @@ jobs:
       - name: Build OpenVPN Debug APK
         run: |
           chmod +x gradlew
-          ./gradlew :main:assembleDebug --stacktrace
+          ./gradlew :main:assembleUiOvpn2Debug --stacktrace
+
 
 
       - name: Upload FahedVPN APK
